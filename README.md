@@ -1,6 +1,6 @@
 # Johann Josefy
 
-Program manager with an engineering foundation. ~20 years across Uber, Nubank, Amazon, and EY, most recently building agentic systems for operations at scale.
+Technical Program Manager with engineering foundation. ~20 years across Uber, Nubank, Amazon, and EY, most recently building agentic systems for operations at scale.
 
 I build agentic systems around real-world workflows: LLM reasoning where it helps, deterministic code where mistakes are expensive, evaluation to know which is which, and a human at the irreversible step.
 
